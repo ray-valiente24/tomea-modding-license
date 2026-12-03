@@ -23,3 +23,15 @@ All source code, assets, textures, models, and compiled files remain the exclusi
 
 ### 5. Disclaimer of Warranty
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL **[Owner / Company Name]** BE LIABLE FOR ANY CLAIM, DAMAGES, WORLD CORRUPTION, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+
+---
+
+## How to Use This License in Your Project
+
+1. Copy the license text above into a `LICENSE.md` file in the root of your repository and replace `[Year]` and `[Owner / Company Name]` with your own details.
+2. Add the following to the bottom of your project's `README.md`:
+
+```markdown
+## License
+This project is licensed under the [Tomea Modding License (TML) v1.0](https://github.com/ray-valiente24/tomea-modding-license/). See [LICENSE.md](./LICENSE.md) for full details.
+```
