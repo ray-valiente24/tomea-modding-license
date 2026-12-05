@@ -1,4 +1,4 @@
-# Tomea Modding License (TML) v1.0
+# Tomea Modding License (TML) v1.1
 
 Copyright (c) [Year] [Owner / Company Name]. All Rights Reserved.
 
@@ -33,8 +33,8 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 1. Copy the license text above into a `LICENSE.md` file in your project root and replace `[Year]` and `[Owner / Company Name]` with your own details.
 2. Paste this clickable badge into your project's `README.md`:
 
-[![License: TML v1.0](https://shields.io)](https://github.com/ray-valiente24/tomea-modding-license)
+[![License: TML v1.1](https://shields.io)](https://github.com/ray-valiente24/tomea-modding-license)
 
 ```markdown
-[![License: TML v1.0](https://shields.io)](https://github.com/ray-valiente24/tomea-modding-license)
+[![License: TML v1.1](https://shields.io)](https://github.com/ray-valiente24/tomea-modding-license)
 ```
