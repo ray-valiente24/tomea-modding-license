@@ -13,9 +13,10 @@ All source code, assets, textures, models, and compiled files remain the exclusi
 * **Compile & Play:** You may download the source code, compile it yourself, and use the compiled version (`.jar`) for personal gameplay or private servers.
 * **Learn & Take Snippets:** You may study the code for inspiration and copy small snippets or structural templates into your own projects, provided you do not copy the mod as a whole or present the Owner's work as your own.
 * **Share & Talk About It:** You may share screenshots, videos, reviews, and discussions about the Software with others, as long as you do not redistribute the files themselves.
+* **Fork on GitHub:** You can freely fork any mod under this license as long as you credit the original creator and modify the code significantly.
 
 ### 3. What You Are NOT Allowed to Do
-* **No Reuploading or Redistribution:** You may **not** reupload, mirror, or redistribute the source code or compiled `.jar` files on GitHub, Modrinth, CurseForge, Planet Minecraft, file-sharing sites, or any other code-hosting or mod-hosting platform—whether modified or unmodified.
+* **No Reuploading or Redistribution:** You may **not** reupload, mirror, or redistribute the source code or compiled `.jar` files on GitHub, Modrinth, CurseForge, Planet Minecraft, file-sharing sites, or any other code-hosting or mod-hosting platform unmodified.
 * **No False Attribution:** You may **not** claim that you made the Software, nor tell or imply to others that **[Owner / Company Name]** did not create it.
 
 ### 4. Social Media & Content Creation Requirement
